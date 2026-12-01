@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "userhunter"
+version = "1.0.0"
+description = "Asynchronous OSINT username reconnaissance CLI tool."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx",
+    "rich",
+    "typer",
+    "pydantic",
+]
+
+[project.scripts]
+userhunter = "src.main:app"
+
+[tool.setuptools.packages.find]
+include = ["src*"]

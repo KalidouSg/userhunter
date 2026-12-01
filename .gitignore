@@ -1,0 +1,20 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Scan output files & OS clutter
+results.json
+*.log
+.DS_Store
+Thumbs.db
+# Packaging artifacts
+*.egg-info/
+build/
+dist/
