@@ -36,7 +36,7 @@ pip install git+[https://github.com/KalidouSg/userhunter.git](https://github.com
 
 #### 🪟 Windows (CMD / PowerShell)
 ```cmd
-git clone [https://github.com/KalidouSg/userhunter.git](https://github.com/KalidouSg/userhunter.git)
+git clone [https://github.com/KalidouSg/userhunter.git]
 cd userhunter
 pip install .
 ```
