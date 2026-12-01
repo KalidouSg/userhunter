@@ -12,5 +12,5 @@ An asynchronous CLI OSINT tool built in Python that checks for username availabi
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/KalidouSg/userhunter.git](https://github.com/YOUR_USERNAME/userhunter.git)
+   git clone [https://github.com/KalidouSg/userhunter.git](https://github.com/KalidouSg/userhunter.git)
    cd userhunter
