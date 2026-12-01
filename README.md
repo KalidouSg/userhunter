@@ -26,7 +26,7 @@
 Install `userhunter` directly from GitHub in **one command** so it works from any terminal window on Windows, Linux, or macOS:
 
 ```bash
-pip install git+[https://github.com/KalidouSg/userhunter.git](https://github.com/KalidouSg/userhunter.git)
+pip install git+[https://github.com/KalidouSg/userhunter.git]
 ```
 *(Or using `pipx` for isolated global CLI tools: `pipx install git+https://github.com/KalidouSg/userhunter.git`)*
 
